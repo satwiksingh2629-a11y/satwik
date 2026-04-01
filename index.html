@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GlobalExchange - Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💱 GlobalExchange</h1>
+
+    <div class="converter">
+        <input type="number" id="amount" placeholder="Enter amount">
+
+        <div class="dropdowns">
+            <select id="fromCurrency"></select>
+            <span>➡</span>
+            <select id="toCurrency"></select>
+        </div>
+
+        <button onclick="convertCurrency()">Convert</button>
+
+        <h2 id="result">Result: </h2>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
